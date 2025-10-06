@@ -1,5 +1,3 @@
-[DRAFT] This document is a draft for release 0.4.0
-
 Applicability of the document: **From release 0.4.0**
 
 ## General
