@@ -24,6 +24,13 @@ Version numbers in screenshots may not be up-to-date.
 
 ## With the official Python extension
 
+### Ensure the official Python extension is installed 
+
+This mode delegates most of the work to the **Python extension**. Its installation is a requirement.
+
+- For VSCode users: [🔗 Python extension (VSCode Marketplace)](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+- For Cursor users: [🔗 Python extension (Open VSX Registry)](https://open-vsx.org/extension/ms-python/python)
+
 ### Virtual environment creation
 
 First, let's create an virtual environment from scratch in the project's directory for demonstrations purposes:
